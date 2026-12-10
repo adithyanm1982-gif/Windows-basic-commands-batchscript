@@ -1,4 +1,4 @@
-<img width="740" height="220" alt="image" src="https://github.com/user-attachments/assets/1ada0dc1-83da-49d2-acb2-5bf785549cb4" /># Windows-basic-commands-batchscript
+# Windows basic commands batchscript
 Ex08-Windows-basic-commands-batchscript
 
 ### DEVELOPER: ADITHYA NM
@@ -24,54 +24,64 @@ Execute the necessary commands/batch file for the desired output.
 Create a directory named "my-folder"
 
 ### 1. COMMAND AND OUTPUT
+Remove the directory "my-folder"
+
 <img width="730" height="141" alt="image" src="https://github.com/user-attachments/assets/a9ec1ddc-27ea-4a0f-92c5-7a1764074f85" />
 
-Remove the directory "my-folder"
 
 
 ### 2. COMMAND AND OUTPUT
+Create the file Rose.txt
+
 <img width="740" height="197" alt="image" src="https://github.com/user-attachments/assets/dcb6e86d-60ec-48ef-9c5d-07d0d746589d" />
 
-Create the file Rose.txt
 
 
 ### 3. COMMAND AND OUTPUT
+Create the file hello.txt using echo and redirection
+
 <img width="866" height="120" alt="image" src="https://github.com/user-attachments/assets/d458596f-8074-4413-85d4-1eb4d7640310" />
 
-Create the file hello.txt using echo and redirection
 
 
 ### 4. COMMAND AND OUTPUT
+Copy the file hello.txt into the file hello1.txt
+
 <img width="762" height="70" alt="image" src="https://github.com/user-attachments/assets/6b757aae-7d3d-4020-a02b-1a526fe32d6a" />
 
-Copy the file hello.txt into the file hello1.txt
 
 
 ### 5. COMMAND AND OUTPUT
+Remove the file hello1.txt
+
 <img width="651" height="92" alt="image" src="https://github.com/user-attachments/assets/194bf67e-019f-45ff-843e-21b9268fc71b" />
 
-Remove the file hello1.txt
 
 
 ### 6. COMMAND AND OUTPUT
+List out the file hello1.txt in the current directory
+
 <img width="727" height="137" alt="image" src="https://github.com/user-attachments/assets/e06066e0-12c3-42a3-8c1c-0eb17484f3de" />
 
-List out the file hello1.txt in the current directory
 
 
 ### 7. COMMAND AND OUTPUT
+List out all the associated file extensions 
+
 <img width="667" height="831" alt="image" src="https://github.com/user-attachments/assets/a908556a-5220-41bc-ba0a-b229af1a9370" />
 
-List out all the associated file extensions 
 
 
 ### 8. COMMAND AND OUTPUT
+Compare the file hello.txt and rose.txt
+
 <img width="740" height="220" alt="image" src="https://github.com/user-attachments/assets/d6a4324b-1267-4363-a6d2-783a13e7687a" />
 
-Compare the file hello.txt and rose.txt
 
 
 ### 9. COMMAND AND OUTPUT
+
+
 
 ## Exercise 2: Advanced Batch Scripting
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
