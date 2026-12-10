@@ -1,4 +1,4 @@
-# Windows-basic-commands-batchscript
+<img width="740" height="220" alt="image" src="https://github.com/user-attachments/assets/1ada0dc1-83da-49d2-acb2-5bf785549cb4" /># Windows-basic-commands-batchscript
 Ex08-Windows-basic-commands-batchscript
 
 ### DEVELOPER: ADITHYA NM
@@ -36,26 +36,38 @@ Create the file Rose.txt
 
 
 ### 3. COMMAND AND OUTPUT
+<img width="866" height="120" alt="image" src="https://github.com/user-attachments/assets/d458596f-8074-4413-85d4-1eb4d7640310" />
+
 Create the file hello.txt using echo and redirection
 
 
 ### 4. COMMAND AND OUTPUT
+<img width="762" height="70" alt="image" src="https://github.com/user-attachments/assets/6b757aae-7d3d-4020-a02b-1a526fe32d6a" />
+
 Copy the file hello.txt into the file hello1.txt
 
 
 ### 5. COMMAND AND OUTPUT
+<img width="651" height="92" alt="image" src="https://github.com/user-attachments/assets/194bf67e-019f-45ff-843e-21b9268fc71b" />
+
 Remove the file hello1.txt
 
 
 ### 6. COMMAND AND OUTPUT
+<img width="727" height="137" alt="image" src="https://github.com/user-attachments/assets/e06066e0-12c3-42a3-8c1c-0eb17484f3de" />
+
 List out the file hello1.txt in the current directory
 
 
 ### 7. COMMAND AND OUTPUT
+<img width="667" height="831" alt="image" src="https://github.com/user-attachments/assets/a908556a-5220-41bc-ba0a-b229af1a9370" />
+
 List out all the associated file extensions 
 
 
 ### 8. COMMAND AND OUTPUT
+<img width="740" height="220" alt="image" src="https://github.com/user-attachments/assets/d6a4324b-1267-4363-a6d2-783a13e7687a" />
+
 Compare the file hello.txt and rose.txt
 
 
