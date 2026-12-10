@@ -92,6 +92,7 @@ Compare the file hello.txt and rose.txt
 ### 1. 
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
 ### OUTPUT
+<img width="812" height="175" alt="image" src="https://github.com/user-attachments/assets/d3dfa679-8e30-4ca6-9f22-436d8c69358d" />
 
 
 
@@ -115,7 +116,6 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 ## 4.
 Write a batch script to check whether a file named sample.txt exists in the current directory. If the file exists, display the message sample.txt exists. Otherwise, display sample.txt does not exist. Pause the script at the end to view the result.
-
 Instructions:
 Use the IF EXIST conditional statement.
 Make sure the script works for files located in the same directory as the batch file.
