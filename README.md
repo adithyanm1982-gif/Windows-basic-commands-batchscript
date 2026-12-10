@@ -105,12 +105,14 @@ Ask the user if they want to check another number.
 Repeat the process if the user enters Y, and exit with a thank-you message if the user enters N.
 Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 ### OUTPUT
+<img width="905" height="445" alt="image" src="https://github.com/user-attachments/assets/3bfbc5da-5229-4b6c-9868-a40147791532" />
 
 
 
 ## 3.
 Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1 to 5) and displays each number with the label Number:. The output should pause at the end.
 ### OUTPUT
+<img width="825" height="316" alt="image" src="https://github.com/user-attachments/assets/4953fa44-b9a5-457b-a1d7-5a1d3259b58e" />
 
 
 
@@ -122,6 +124,7 @@ Make sure the script works for files located in the same directory as the batch 
 Use pause to keep the command window open after displaying the message.
 Expected Output (if the file exists):
 ### OUTPUT
+<img width="832" height="646" alt="image" src="https://github.com/user-attachments/assets/78099e8c-2adb-4f2b-931b-d08f828a09af" />
 
 
 
@@ -132,6 +135,7 @@ Create a File – Creates a file named newfile.txt with the content This is a ne
 Exit – Exits the script with a goodbye message
 The script should repeatedly display the menu until the user chooses to exit. Use goto statements to handle menu navigation.
 ### OUTPUT
+<img width="920" height="557" alt="image" src="https://github.com/user-attachments/assets/a570b164-47f4-4ffe-be05-f80af6953623" />
 
 
 
