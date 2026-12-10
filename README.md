@@ -10,14 +10,10 @@ To execute Windows basic commands and batch scripting
 # DESIGN STEPS:
 
 ## Step 1:
-
 Navigate to any Windows environment installed on the system or installed inside a virtual environment like virtual box/vmware 
-
 ## Step 2:
-
 Write the Windows commands / batch file . Save each script in a file with a .bat extension. Ensure you have the necessary permissions to perform the operations. Adapt paths as needed based on your system configuration.
 ## Step 3:
-
 Execute the necessary commands/batch file for the desired output. 
 
 
@@ -28,30 +24,40 @@ Execute the necessary commands/batch file for the desired output.
 Create a directory named "my-folder"
 
 ### 1. COMMAND AND OUTPUT
+<img width="730" height="141" alt="image" src="https://github.com/user-attachments/assets/a9ec1ddc-27ea-4a0f-92c5-7a1764074f85" />
+
 Remove the directory "my-folder"
 
+
 ### 2. COMMAND AND OUTPUT
+<img width="740" height="197" alt="image" src="https://github.com/user-attachments/assets/dcb6e86d-60ec-48ef-9c5d-07d0d746589d" />
+
 Create the file Rose.txt
+
 
 ### 3. COMMAND AND OUTPUT
 Create the file hello.txt using echo and redirection
 
-### 4. COMMAND AND OUTPUT
 
+### 4. COMMAND AND OUTPUT
 Copy the file hello.txt into the file hello1.txt
 
-### 5. COMMAND AND OUTPUT
 
+### 5. COMMAND AND OUTPUT
 Remove the file hello1.txt
+
 
 ### 6. COMMAND AND OUTPUT
 List out the file hello1.txt in the current directory
 
+
 ### 7. COMMAND AND OUTPUT
 List out all the associated file extensions 
 
+
 ### 8. COMMAND AND OUTPUT
 Compare the file hello.txt and rose.txt
+
 
 ### 9. COMMAND AND OUTPUT
 
