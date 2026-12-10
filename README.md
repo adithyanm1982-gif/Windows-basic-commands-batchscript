@@ -1,19 +1,22 @@
 # Windows-basic-commands-batchscript
 Ex08-Windows-basic-commands-batchscript
 
+### DEVELOPER: ADITHYA NM
+### REG NO: 212225040011
+
 # AIM:
 To execute Windows basic commands and batch scripting
 
 # DESIGN STEPS:
 
-### Step 1:
+## Step 1:
 
 Navigate to any Windows environment installed on the system or installed inside a virtual environment like virtual box/vmware 
 
-### Step 2:
+## Step 2:
 
 Write the Windows commands / batch file . Save each script in a file with a .bat extension. Ensure you have the necessary permissions to perform the operations. Adapt paths as needed based on your system configuration.
-### Step 3:
+## Step 3:
 
 Execute the necessary commands/batch file for the desired output. 
 
@@ -24,42 +27,33 @@ Execute the necessary commands/batch file for the desired output.
 ## Exercise 1: Basic Directory and File Operations
 Create a directory named "my-folder"
 
-## COMMAND AND OUTPUT
-
+### 1. COMMAND AND OUTPUT
 Remove the directory "my-folder"
 
-## COMMAND AND OUTPUT
-
-
+### 2. COMMAND AND OUTPUT
 Create the file Rose.txt
 
-## COMMAND AND OUTPUT
-
-
+### 3. COMMAND AND OUTPUT
 Create the file hello.txt using echo and redirection
 
-## COMMAND AND OUTPUT
+### 4. COMMAND AND OUTPUT
 
 Copy the file hello.txt into the file hello1.txt
 
-## COMMAND AND OUTPUT
+### 5. COMMAND AND OUTPUT
 
 Remove the file hello1.txt
 
-## COMMAND AND OUTPUT
-
+### 6. COMMAND AND OUTPUT
 List out the file hello1.txt in the current directory
 
-## COMMAND AND OUTPUT
-
+### 7. COMMAND AND OUTPUT
 List out all the associated file extensions 
 
-## COMMAND AND OUTPUT
-
-
+### 8. COMMAND AND OUTPUT
 Compare the file hello.txt and rose.txt
 
-## COMMAND AND OUTPUT
+### 9. COMMAND AND OUTPUT
 
 ## Exercise 2: Advanced Batch Scripting
 Create a batch file named on the desktop. The batch file need to have a variable assigned with a desired name for ex. name="John" and display as "Hello, John".
@@ -68,7 +62,7 @@ Create a batch file named on the desktop. The batch file need to have a variable
 
 
 
-## OUTPUT
+### OUTPUT
 
 
 
@@ -82,7 +76,7 @@ Handle invalid inputs for the continuation prompt (Y/N) gracefully.
 
 
 
-## OUTPUT
+### OUTPUT
 
 
 
@@ -92,7 +86,7 @@ Write a batch file that uses a FOR loop to iterate over a sequence of numbers (1
 
 
 
-## OUTPUT
+### OUTPUT
 
 
 
@@ -105,7 +99,7 @@ Make sure the script works for files located in the same directory as the batch 
 Use pause to keep the command window open after displaying the message.
 Expected Output (if the file exists):
 
-## OUTPUT
+### OUTPUT
 
 
 Write a batch script that displays a simple menu with three options:
@@ -115,7 +109,7 @@ Exit – Exits the script with a goodbye message
 The script should repeatedly display the menu until the user chooses to exit. Use goto statements to handle menu navigation.
 
 
-## OUTPUT
+### OUTPUT
 
 
 
