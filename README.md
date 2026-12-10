@@ -21,65 +21,69 @@ Execute the necessary commands/batch file for the desired output.
 
 # WINDOWS COMMANDS:
 ## Exercise 1: Basic Directory and File Operations
-Create a directory named "my-folder"
+
+
 
 ### 1. COMMAND AND OUTPUT
-Remove the directory "my-folder"
+Create a directory named "my-folder"
 
-<img width="730" height="141" alt="image" src="https://github.com/user-attachments/assets/a9ec1ddc-27ea-4a0f-92c5-7a1764074f85" />
+<img width="737" height="72" alt="image" src="https://github.com/user-attachments/assets/94cd140b-32ac-489b-b134-725ffd371c05" />
 
 
 
 ### 2. COMMAND AND OUTPUT
+Remove the directory "my-folder"
+
+<img width="767" height="72" alt="image" src="https://github.com/user-attachments/assets/6f5f5c53-4500-46fd-aeb1-e95d8b3e92fe" />
+
+
+
+### 3. COMMAND AND OUTPUT
 Create the file Rose.txt
 
 <img width="740" height="197" alt="image" src="https://github.com/user-attachments/assets/dcb6e86d-60ec-48ef-9c5d-07d0d746589d" />
 
 
 
-### 3. COMMAND AND OUTPUT
+### 4. COMMAND AND OUTPUT
 Create the file hello.txt using echo and redirection
 
 <img width="866" height="120" alt="image" src="https://github.com/user-attachments/assets/d458596f-8074-4413-85d4-1eb4d7640310" />
 
 
 
-### 4. COMMAND AND OUTPUT
+### 5. COMMAND AND OUTPUT
 Copy the file hello.txt into the file hello1.txt
 
 <img width="762" height="70" alt="image" src="https://github.com/user-attachments/assets/6b757aae-7d3d-4020-a02b-1a526fe32d6a" />
 
 
 
-### 5. COMMAND AND OUTPUT
+### 6. COMMAND AND OUTPUT
 Remove the file hello1.txt
 
 <img width="651" height="92" alt="image" src="https://github.com/user-attachments/assets/194bf67e-019f-45ff-843e-21b9268fc71b" />
 
 
 
-### 6. COMMAND AND OUTPUT
+### 7. COMMAND AND OUTPUT
 List out the file hello1.txt in the current directory
 
 <img width="727" height="137" alt="image" src="https://github.com/user-attachments/assets/e06066e0-12c3-42a3-8c1c-0eb17484f3de" />
 
 
 
-### 7. COMMAND AND OUTPUT
+### 8. COMMAND AND OUTPUT
 List out all the associated file extensions 
 
 <img width="667" height="831" alt="image" src="https://github.com/user-attachments/assets/a908556a-5220-41bc-ba0a-b229af1a9370" />
 
 
 
-### 8. COMMAND AND OUTPUT
+### 9. COMMAND AND OUTPUT
 Compare the file hello.txt and rose.txt
 
 <img width="740" height="220" alt="image" src="https://github.com/user-attachments/assets/d6a4324b-1267-4363-a6d2-783a13e7687a" />
-
-
-
-### 9. COMMAND AND OUTPUT
 
 
 
